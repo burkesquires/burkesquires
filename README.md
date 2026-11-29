@@ -23,9 +23,9 @@ At the **University of Texas at Tyler**, I contribute to the **UT REAL Health AI
 | Project | Description | Domain |
 | --- | --- | --- |
 | [WeightScan](https://github.com/burkesquires/weightscan) | Experimental statistical analysis of AI model weights to identify potentially suspicious characteristics in Safetensors and GGUF files. | AI Security |
+| [FLU 2.0 Core Ontology](https://github.com/burkesquires/flu2.0-core) | Self-contained, MIREOT-based OWL ontology for the influenza A virus lifecycle built on reuse-first principles (BFO, RO, GO, Reactome). | Knowledge Engineering |
 | [FeaVar](https://github.com/burkesquires/FeaVar) | Modular Python package for analyzing and clustering biological sequence feature variants (SFVTs). | Bioinformatics |
 | [Python Programming for Biologists](https://github.com/burkesquires/python_biologist) | Open scientific programming curriculum covering Python, data analysis, visualization, machine learning, and reproducible science (150+ stars, 80+ forks). | Open Education |
-| [Norovirus Variability](https://github.com/burkesquires/norovirus_variability) | Computational analysis of norovirus sequence variability supporting peer-reviewed *PLOS Pathogens* research. | Computational Biology |
 
 ## Technical Expertise
 
